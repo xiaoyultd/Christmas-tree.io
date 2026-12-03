@@ -23,20 +23,16 @@ export default function About() {
       <main className="flex-1">
         <section className="relative overflow-hidden bg-navy text-white">
           <div className="max-w-[1440px] mx-auto grid lg:grid-cols-[0.9fr_1.1fr] min-h-[680px]">
-            <motion.div initial={{ opacity: 0, x: -25 }} animate={{ opacity: 1, x: 0 }} className="relative z-10 px-6 md:px-12 lg:pl-20 lg:pr-14 py-20 lg:py-28 flex flex-col justify-center">
+            <motion.div initial={{ opacity: 0, x: -25 }} animate={{ opacity: 1, x: 0 }} className="relative z-10 order-2 lg:order-1 px-6 md:px-12 lg:pl-20 lg:pr-14 py-20 lg:py-28 flex flex-col justify-center">
               <div className="flex items-center gap-2 text-gold text-xs font-bold tracking-[0.2em] uppercase mb-7"><Building2 className="w-4 h-4" /> Guangzhou Xiaoyu Import & Export</div>
               <h1 className="text-5xl md:text-6xl font-bold leading-[1.06] mb-7">A practical export partner for Christmas tree buyers.</h1>
               <p className="text-white/68 text-lg leading-8 mb-9 max-w-xl">We connect international buyers with a focused Christmas tree catalog and coordinate product selection, specification, packaging and export communication with our manufacturing partners.</p>
               <div className="flex flex-wrap gap-3"><Link to="/products/" className="inline-flex items-center gap-2 bg-gold text-white font-semibold px-7 py-4 rounded-md hover:bg-gold/90">Explore our catalog <ArrowRight className="w-4 h-4" /></Link><Link to="/contact/" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-7 py-4 rounded-md hover:bg-white/10">Talk to our team</Link></div>
             </motion.div>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }} className="relative min-h-[520px] lg:min-h-full">
-              <img src="/products/catalog-023-1.webp" alt="Xiaoyu Christmas tree product collection" className="absolute inset-0 w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-r from-navy/45 via-transparent to-transparent hidden lg:block" />
-              <div className="absolute bottom-6 left-6 right-6 md:right-auto md:w-[390px] bg-white/95 text-navy rounded-xl p-5 shadow-2xl">
-                <div className="flex items-center gap-2 text-gold text-xs font-bold uppercase tracking-widest"><MapPin className="w-4 h-4" /> Guangzhou, China</div>
-                <p className="text-sm text-muted-foreground leading-6 mt-3">An export-focused company presenting 106 Christmas tree series across four core collections.</p>
-              </div>
-            </motion.div>
+            <motion.figure initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }} className="order-1 lg:order-2 bg-[#f6f1ea] p-6 md:p-10 flex flex-col justify-center">
+              <img src="/products/catalog-023-1.webp" alt="Lit Christmas tree styled beside a window in a sitting room" className="w-full aspect-square object-cover rounded-[2rem]" />
+              <figcaption className="mt-4 flex items-start gap-2 text-sm text-navy/70"><MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" /> Guangzhou, China · 106 Christmas tree series across four collections.</figcaption>
+            </motion.figure>
           </div>
         </section>
 
@@ -57,7 +53,13 @@ export default function About() {
         <section className="py-24 md:py-32 bg-white">
           <div className="max-w-7xl mx-auto px-6">
             <div className="grid lg:grid-cols-2 gap-6 mb-20">
-              <div className="grid grid-cols-2 gap-3 min-h-[580px]"><img src="/products/catalog-054-1.webp" alt="Green Christmas tree range" className="w-full h-full object-cover rounded-2xl row-span-2" /><img src="/products/catalog-074-1.webp" alt="Snow flocked Christmas tree" className="w-full h-full object-cover rounded-2xl" /><img src="/products/catalog-096-1.webp" alt="Tabletop Christmas tree" className="w-full h-full object-cover rounded-2xl" /></div>
+              <div className="grid gap-4 content-center">
+                <img src="/products/catalog-054-1.webp" alt="Green Christmas tree with lights in a sitting room" className="w-full aspect-square object-cover rounded-[1.75rem]" />
+                <div className="grid grid-cols-2 gap-4">
+                  <img src="/products/catalog-074-1.webp" alt="Snow flocked Christmas tree" className="w-full aspect-square object-cover rounded-[1.25rem]" />
+                  <img src="/products/catalog-096-1.webp" alt="Tabletop Christmas trees with berries and pinecones" className="w-full aspect-square object-cover rounded-[1.25rem]" />
+                </div>
+              </div>
               <div className="bg-navy rounded-2xl p-8 md:p-12 text-white flex flex-col justify-center">
                 <div className="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-5">What buyers can source</div>
                 <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6">A catalog built around real buying needs.</h2>

@@ -20,10 +20,12 @@ export default function Advantages() {
             {steps.map((step) => <div key={step.num} className="border-t border-white/15 pt-5"><div className="flex items-center justify-between mb-4"><step.icon className="w-5 h-5 text-gold" /><span className="text-xs text-white/35">{step.num}</span></div><h3 className="font-playfair text-xl font-bold mb-2">{step.title}</h3><p className="text-sm text-white/55 leading-6">{step.text}</p></div>)}
           </div>
         </motion.div>
-        <div className="grid grid-cols-2 min-h-[620px] lg:min-h-full">
-          <img src="/products/catalog-015-1.webp" alt="Christmas tree product presentation" className="w-full h-full object-cover row-span-2" />
-          <img src="/products/catalog-055-1.webp" alt="Green Christmas tree product detail" className="w-full h-full object-cover" />
-          <img src="/products/catalog-092-1.webp" alt="Tabletop Christmas tree collection" className="w-full h-full object-cover" />
+        <div className="bg-[#f6f1ea] p-6 md:p-10 grid gap-4 content-center">
+          <img src="/products/catalog-015-1.webp" alt="Flocked Christmas tree styled in a bright living room" className="w-full aspect-square object-cover rounded-[1.75rem]" />
+          <div className="grid grid-cols-2 gap-4">
+            <img src="/products/catalog-055-1.webp" alt="Green Christmas tree with lights in a sitting room" className="w-full aspect-square object-cover rounded-[1.25rem]" />
+            <img src="/products/catalog-092-1.webp" alt="Tabletop Christmas tree collection" className="w-full aspect-square object-cover rounded-[1.25rem]" />
+          </div>
         </div>
       </div>
     </section>

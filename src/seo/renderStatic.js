@@ -64,7 +64,7 @@ const PAGE_STYLE = `
   nav a{margin-right:14px}
   .box{background:#fff;border-left:4px solid #d4a85a;padding:16px 18px}
   article{background:#fff;border:1px solid #e4dccb;border-radius:12px;padding:18px;margin:16px 0}
-  img{max-width:280px;height:auto;border-radius:8px}
+  img{max-width:100%;height:auto;border-radius:12px}
   dt{font-weight:700;color:#102039}
   footer{border-top:1px solid #ddd;color:#526073}
 `.replace(/\s+/g, ' ');
@@ -324,6 +324,8 @@ export function renderSnapshot(id, products = []) {
       <h1>Christmas trees built for retail.</h1>
       <p>A focused wholesale collection for importers, distributors, retailers and commercial projects. Explore ${SERIES_COUNT} product series with size, material and variant details ready for quotation.</p>
       <p>OEM and private-label requests are reviewed against the selected design. Price, minimum order quantity and lead time are quoted per order.</p>
+      <h2>Settings buyers ask about</h2>
+      <p>The homepage shows catalog-style trees placed in a living room, a bedroom, an apartment entry, a covered porch, a front yard and driveway, a supermarket aisle, a hotel lobby, a restaurant, an office reception, a shopping-mall atrium, a church, an exhibition hall, a civic plaza, and a park. These pictures are display settings. They are not a weather rating, a size rating, or a promise that every model fits every room. Published sizes stay on each catalog series.</p>
       <h2>Four collections</h2>
       <ul>${collections}</ul>
       <p><a href="/products/">Open the visual catalog</a> · <a href="${CATALOG_PATH}">Read the full model list</a></p>
