@@ -1,4 +1,7 @@
-function Photo({ src, alt, label, note, aspect }) {
+import { sceneById } from '@/components/home/applicationScenes';
+
+function Photo({ id }) {
+  const { src, alt, label, note, aspect } = sceneById(id);
   return (
     <figure>
       <img src={src} alt={alt} className={`w-full ${aspect} object-cover rounded-[1.75rem]`} />
@@ -31,12 +34,12 @@ export default function ScenePlaces() {
       <Chapter
         kicker="In the home"
         title="Entries, hallways, and bedrooms."
-        text="The living room above takes a full tree. Narrower rooms are where buyers look at slim and pencil profiles: an apartment entry, a hallway, or a bedroom corner."
+        text="A full tree belongs in the living room, and that scene leads the rotation above. Narrower rooms are where buyers look at slim and pencil profiles: an apartment entry, a hallway, or a bedroom corner."
         tone="bg-white"
       >
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
-          <Photo src="/scenes/entry.webp" aspect="aspect-[3/4]" label="Apartment entry" note="A pencil tree beside the door, narrow enough for a hallway." alt="Slim pencil Christmas tree with lights in an apartment entry next to a white door" />
-          <Photo src="/scenes/bedroom.webp" aspect="aspect-[3/4]" label="Bedroom" note="A tree kept in the corner of a bedroom, clear of the bed." alt="Christmas tree with warm lights standing in the corner of a bedroom" />
+          <Photo id="entry" />
+          <Photo id="bedroom" />
         </div>
       </Chapter>
 
@@ -47,8 +50,8 @@ export default function ScenePlaces() {
         tone="bg-[#f6f1ea]"
       >
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
-          <Photo src="/scenes/porch.webp" aspect="aspect-[4/3]" label="Covered porch" note="Tree, door, and facade read together." alt="Christmas tree with lights standing on the covered porch of a white American house" />
-          <Photo src="/scenes/driveway.webp" aspect="aspect-[4/3]" label="Front yard and driveway" note="Placed on the walk in front of the garage." alt="Christmas tree with lights on the front walk of an American house beside the driveway" />
+          <Photo id="porch" />
+          <Photo id="driveway" />
         </div>
       </Chapter>
 
@@ -58,7 +61,7 @@ export default function ScenePlaces() {
         text="A seasonal aisle with trees standing in the walkway and decorations on the shelves. The same kind of floor display is what gift and furniture shops ask for when they want the tree seen before the box."
         tone="bg-white"
       >
-        <Photo src="/scenes/store.webp" aspect="aspect-[4/3]" label="Supermarket aisle" note="Full trees on the floor, smaller decorated trees on the shelf." alt="Three artificial Christmas trees standing in a bright supermarket aisle between shelves of ornaments" />
+        <Photo id="store" />
       </Chapter>
 
       <Chapter
@@ -68,10 +71,10 @@ export default function ScenePlaces() {
         tone="bg-[#f6f1ea]"
       >
         <div className="grid gap-8 lg:gap-12">
-          <Photo src="/scenes/hotel.webp" aspect="aspect-[4/3]" label="Hotel lobby" note="Beside the reception desk." alt="Decorated Christmas tree in a hotel lobby next to a marble reception desk" />
+          <Photo id="hotel" />
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
-            <Photo src="/scenes/restaurant.webp" aspect="aspect-[4/3]" label="Restaurant" note="A decorated tree on the table by the window." alt="Decorated tabletop Christmas tree on a set restaurant table beside a window" />
-            <Photo src="/scenes/office.webp" aspect="aspect-[4/3]" label="Office reception" note="In the waiting area, in daylight." alt="Christmas tree with lights in a bright office reception beside lounge chairs" />
+            <Photo id="restaurant" />
+            <Photo id="office" />
           </div>
         </div>
       </Chapter>
@@ -83,12 +86,12 @@ export default function ScenePlaces() {
         tone="bg-white"
       >
         <div className="grid gap-8 lg:gap-12">
-          <Photo src="/scenes/mall.webp" aspect="aspect-[4/3]" label="Shopping-mall atrium" note="A center-court tree under the skylight." alt="Large Christmas tree standing in the center of a shopping mall atrium" />
+          <Photo id="mall" />
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
-            <Photo src="/scenes/church.webp" aspect="aspect-[4/3]" label="Church" note="In the side aisle, among the pews." alt="Christmas tree with lights standing in the aisle of a church" />
-            <Photo src="/scenes/exhibition.webp" aspect="aspect-[4/3]" label="Exhibition hall" note="At the entrance of a convention space." alt="Christmas tree with lights in a bright exhibition hall" />
-            <Photo src="/scenes/plaza.webp" aspect="aspect-[4/3]" label="Civic plaza" note="A square in front of a public building. The height shown is the photograph, not a catalog size." alt="Large Christmas tree with lights planted in a stone planter in a civic plaza" />
-            <Photo src="/scenes/park.webp" aspect="aspect-[4/3]" label="Park" note="A lawn display. Outdoor suitability is confirmed per model, not assumed from this picture." alt="Christmas tree with lights standing on a park lawn beside a path" />
+            <Photo id="church" />
+            <Photo id="exhibition" />
+            <Photo id="plaza" />
+            <Photo id="park" />
           </div>
         </div>
       </Chapter>
