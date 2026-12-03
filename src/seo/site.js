@@ -56,13 +56,13 @@ export const CATEGORIES = [
   {
     name: 'Green Christmas Trees',
     count: 21,
-    image: '/products/catalog-052-1.webp',
+    image: '/products/catalog-055-1.webp',
     copy: 'Classic green profiles in varied heights, tip structures and finishes for broad commercial use.',
   },
   {
     name: 'Snow Flocked Trees',
     count: 10,
-    image: '/products/catalog-071-1.webp',
+    image: '/products/catalog-015-1.webp',
     copy: 'Winter-led flocked designs for immersive store, event and residential collections.',
   },
   {

@@ -3,7 +3,7 @@ import { ArrowRight, MessageCircle } from 'lucide-react';
 import { CATALOG_PRODUCTS } from '@/data/catalogProducts';
 import { CATALOG_PATH, categoryProductsPath } from '@/seo/site';
 
-const PICKS = [2, 50, 70, 83].map((index) => CATALOG_PRODUCTS[index]);
+const PICKS = [2, 54, 73, 83].map((index) => CATALOG_PRODUCTS[index]);
 
 export default function HomeProductShowcase() {
   return (
@@ -13,10 +13,10 @@ export default function HomeProductShowcase() {
           <div><div className="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-4">Buyer shortlist</div><h2 className="text-4xl md:text-5xl font-bold text-navy">Start with a proven direction.</h2></div>
           <Link to="/products/" className="inline-flex items-center gap-2 text-navy font-semibold border-b border-gold pb-2 self-start">View all 106 series <ArrowRight className="w-4 h-4" /></Link>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {PICKS.map((product) => (
-            <article key={product.id} className="group bg-[#f7f5f0] rounded-xl overflow-hidden">
-              <Link to={categoryProductsPath(product.category)} className="block aspect-[4/5] overflow-hidden bg-stone-100"><img src={product.images[0]} alt={product.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" /></Link>
+            <article key={product.id} className="bg-[#f6f1ea] rounded-[1.5rem] overflow-hidden">
+              <Link to={categoryProductsPath(product.category)} className="block aspect-square bg-[#f6f1ea]"><img src={product.images[0]} alt={product.name} className="w-full h-full object-cover" /></Link>
               <div className="p-5">
                 <div className="text-[10px] text-gold font-bold tracking-wider uppercase mb-2">{product.category}</div>
                 <h3 className="font-playfair text-xl text-navy font-bold leading-snug min-h-[52px]">{product.name}</h3>
