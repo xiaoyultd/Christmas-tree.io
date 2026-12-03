@@ -4,6 +4,8 @@ import { ArrowRight, Building2, CheckCircle2, Globe2, Mail, MapPin, Network, Pac
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import CTASection from '@/components/home/CTASection';
+import Seo from '@/components/seo/Seo';
+import { ABOUT_DESCRIPTION, ABOUT_TITLE, EMAIL, pageJsonLd } from '@/seo/site';
 
 const capabilities = [
   { icon: Network, title: 'Manufacturer coordination', text: 'We work with production partners to match catalog models, specifications and order requirements for international buyers.' },
@@ -16,6 +18,7 @@ const buyerTypes = ['Importers & distributors', 'Retail and e-commerce brands', 
 export default function About() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <Seo title={ABOUT_TITLE} description={ABOUT_DESCRIPTION} path="/about/" jsonLd={pageJsonLd('about')} />
       <Navbar />
       <main className="flex-1">
         <section className="relative overflow-hidden bg-navy text-white">
@@ -24,7 +27,7 @@ export default function About() {
               <div className="flex items-center gap-2 text-gold text-xs font-bold tracking-[0.2em] uppercase mb-7"><Building2 className="w-4 h-4" /> Guangzhou Xiaoyu Import & Export</div>
               <h1 className="text-5xl md:text-6xl font-bold leading-[1.06] mb-7">A practical export partner for Christmas tree buyers.</h1>
               <p className="text-white/68 text-lg leading-8 mb-9 max-w-xl">We connect international buyers with a focused Christmas tree catalog and coordinate product selection, specification, packaging and export communication with our manufacturing partners.</p>
-              <div className="flex flex-wrap gap-3"><Link to="/products" className="inline-flex items-center gap-2 bg-gold text-white font-semibold px-7 py-4 rounded-md hover:bg-gold/90">Explore our catalog <ArrowRight className="w-4 h-4" /></Link><Link to="/contact" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-7 py-4 rounded-md hover:bg-white/10">Talk to our team</Link></div>
+              <div className="flex flex-wrap gap-3"><Link to="/products/" className="inline-flex items-center gap-2 bg-gold text-white font-semibold px-7 py-4 rounded-md hover:bg-gold/90">Explore our catalog <ArrowRight className="w-4 h-4" /></Link><Link to="/contact/" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-7 py-4 rounded-md hover:bg-white/10">Talk to our team</Link></div>
             </motion.div>
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }} className="relative min-h-[520px] lg:min-h-full">
               <img src="/products/catalog-023-1.webp" alt="Xiaoyu Christmas tree product collection" className="absolute inset-0 w-full h-full object-cover" />
@@ -43,7 +46,7 @@ export default function About() {
               <div className="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-4">Our role</div>
               <h2 className="text-4xl md:text-5xl font-bold text-navy leading-tight mb-6">We make the sourcing process clearer.</h2>
               <p className="text-muted-foreground leading-7 mb-7">Xiaoyu is an import and export company—not a claim of owning every factory behind the catalog. Our role is to help buyers identify suitable products and coordinate the commercial details with the manufacturers that can produce them.</p>
-              <a href="mailto:summer@yucore.ltd" className="inline-flex items-center gap-2 text-navy font-semibold border-b border-gold pb-2"><Mail className="w-4 h-4" /> summer@yucore.ltd</a>
+              <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-2 text-navy font-semibold border-b border-gold pb-2"><Mail className="w-4 h-4" /> {EMAIL}</a>
             </motion.div>
             <div className="space-y-5">
               {capabilities.map((item, index) => <motion.article key={item.title} initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.08 }} className="bg-white rounded-2xl p-7 md:p-9 border border-navy/5 flex gap-5"><div className="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center shrink-0"><item.icon className="w-6 h-6 text-gold" /></div><div><h3 className="text-2xl font-bold text-navy mb-3">{item.title}</h3><p className="text-muted-foreground leading-7">{item.text}</p></div></motion.article>)}
@@ -60,11 +63,11 @@ export default function About() {
                 <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6">A catalog built around real buying needs.</h2>
                 <p className="text-white/65 leading-7 mb-9">The collection covers premium decorated trees, classic green trees, snow-flocked trees and compact tabletop models. Each series includes model-level information for a more specific inquiry.</p>
                 <div className="grid sm:grid-cols-2 gap-4 mb-9">{buyerTypes.map((type) => <div key={type} className="flex items-center gap-3 border-t border-white/15 pt-4 text-sm text-white/75"><CheckCircle2 className="w-4 h-4 text-gold shrink-0" />{type}</div>)}</div>
-                <Link to="/products" className="inline-flex items-center gap-2 text-gold font-semibold self-start">Browse 106 product series <ArrowRight className="w-4 h-4" /></Link>
+                <Link to="/products/" className="inline-flex items-center gap-2 text-gold font-semibold self-start">Browse 106 product series <ArrowRight className="w-4 h-4" /></Link>
               </div>
             </div>
 
-            <div className="text-center max-w-3xl mx-auto mb-14"><div className="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-4">How we work</div><h2 className="text-4xl md:text-5xl font-bold text-navy mb-5">From a catalog model to an order plan.</h2><p className="text-muted-foreground leading-7">Clear information first, then product confirmation and export coordination.</p></div>
+            <div className="text-center max-w-3xl mx-auto mb-14"><div className="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-4">How we work</div><h2 className="text-4xl md:text-5xl font-bold text-navy mb-5">From a catalog model to an order plan.</h2><p className="text-muted-foreground leading-7">Clear information first, then product confirmation and export coordination. <a className="text-gold underline" href="/wholesale-christmas-trees.html">Read the wholesale sourcing guide</a> or <a className="text-gold underline" href="/christmas-tree-wholesale-faq.html">the buyer FAQ</a>.</p></div>
             <div className="grid md:grid-cols-4 border border-border rounded-2xl overflow-hidden">
               {[
                 ['01', 'Choose models', 'Send the product IDs or images you are interested in.'],

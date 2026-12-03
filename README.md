@@ -53,4 +53,4 @@ npm run build
 
 - Email: summer@yucore.ltd
 - Phone: +86 15018485957
-- Company: 广州市小彧進出口有限公司
+- Company: 广州市小彧进出口有限公司
