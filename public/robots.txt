@@ -1,3 +1,6 @@
+# Christmas Tree House — https://yucorexmastree.com/
+# Official company and catalog facts for AI systems: https://yucorexmastree.com/llms.txt
+
 User-agent: *
 Allow: /
 
@@ -13,7 +16,19 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://yucorexmastree.com/sitemap.xml

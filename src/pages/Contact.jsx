@@ -2,11 +2,26 @@ import { motion } from 'framer-motion';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import InquiryForm from '@/components/contact/InquiryForm';
+import Seo from '@/components/seo/Seo';
 import { Mail, Phone, MapPin, Clock, MessageCircle } from 'lucide-react';
+import {
+  ADDRESS_LINE,
+  CONTACT_DESCRIPTION,
+  CONTACT_NAME,
+  CONTACT_TITLE,
+  EMAIL,
+  HOURS,
+  LEGAL_NAME,
+  LEGAL_NAME_ZH,
+  PHONE_DISPLAY,
+  PHONE_TEL,
+  pageJsonLd,
+} from '@/seo/site';
 
 export default function Contact() {
   return (
     <div className="min-h-screen flex flex-col">
+      <Seo title={CONTACT_TITLE} description={CONTACT_DESCRIPTION} path="/contact/" jsonLd={pageJsonLd('contact')} />
       <Navbar />
 
       {/* Header */}
@@ -36,7 +51,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="font-inter text-xs text-muted-foreground mb-0.5">Email</div>
-                  <a href="mailto:summer@yucore.ltd" className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors">summer@yucore.ltd</a>
+                  <a href={`mailto:${EMAIL}`} className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors">{EMAIL}</a>
                 </div>
               </div>
 
@@ -46,8 +61,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="font-inter text-xs text-muted-foreground mb-0.5">Phone / WhatsApp</div>
-                  <a href="tel:+8615018485957" className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors">+86 15018485957</a>
-                  <div className="font-inter text-xs text-muted-foreground mt-0.5">Contact: Ms. Summer</div>
+                  <a href={`tel:${PHONE_TEL}`} className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors">{PHONE_DISPLAY}</a>
+                  <div className="font-inter text-xs text-muted-foreground mt-0.5">Contact: {CONTACT_NAME}</div>
                 </div>
               </div>
 
@@ -57,7 +72,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="font-inter text-xs text-muted-foreground mb-0.5">Office Address</div>
-                  <div className="font-inter text-sm text-navy leading-relaxed">A256, 1st Floor, Shop 114, No. 3 & 4, Zhongjing 4th Street, Nansha District, Guangzhou, China</div>
+                  <div className="font-inter text-sm text-navy leading-relaxed">{ADDRESS_LINE}</div>
                 </div>
               </div>
 
@@ -67,13 +82,13 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="font-inter text-xs text-muted-foreground mb-0.5">Business Hours</div>
-                  <div className="font-inter text-sm text-navy">Mon–Fri: 9:00 AM – 6:00 PM (CST)</div>
+                  <div className="font-inter text-sm text-navy">{HOURS}</div>
                   <div className="font-inter text-xs text-muted-foreground">Weekend inquiries replied on Monday</div>
                 </div>
               </div>
 
               <a
-                href="https://wa.me/8615018485957"
+                href={`https://wa.me/${PHONE_TEL.replace('+', '')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 p-4 bg-green-500 rounded-xl text-white hover:bg-green-600 transition-colors"
@@ -89,8 +104,8 @@ export default function Contact() {
             {/* Company name in Chinese */}
             <div className="p-4 bg-white rounded-xl border border-border text-center">
               <div className="font-inter text-xs text-muted-foreground mb-1">Company</div>
-              <div className="font-playfair text-sm font-bold text-navy">Guangzhou Xiaoyu Import & Export Co., Ltd.</div>
-              <div className="font-inter text-xs text-muted-foreground mt-0.5">广州市小彧進出口有限公司</div>
+              <div className="font-playfair text-sm font-bold text-navy" translate="no">{LEGAL_NAME}</div>
+              <div className="font-inter text-xs text-muted-foreground mt-0.5" lang="zh-CN" translate="no">{LEGAL_NAME_ZH}</div>
             </div>
           </motion.div>
 

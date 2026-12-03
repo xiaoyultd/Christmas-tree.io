@@ -6,10 +6,13 @@ import CategoryShowcase from '@/components/home/CategoryShowcase';
 import HomeProductShowcase from '@/components/home/HomeProductShowcase';
 import CTASection from '@/components/home/CTASection';
 import BuyerFAQ from '@/components/home/BuyerFAQ';
+import Seo from '@/components/seo/Seo';
+import { HOME_DESCRIPTION, HOME_TITLE, pageJsonLd } from '@/seo/site';
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
+      <Seo title={HOME_TITLE} description={HOME_DESCRIPTION} path="/" jsonLd={pageJsonLd('home')} />
       <Navbar />
       <main className="flex-1">
         <Hero />

@@ -1,17 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Christmas Tree House</title>
+  <title>Page not found | Christmas Tree House</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
     var l = window.location;
     l.replace(
       l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
-      l.pathname.split('/').slice(0, 1).join('/') +
       '/?p=' + encodeURIComponent(l.pathname + l.search) +
       (l.hash || '')
     );
   </script>
 </head>
-<body></body>
+<body>
+  <p>Christmas Tree House — that address is not a published page.</p>
+  <p>
+    <a href="/">Home</a> ·
+    <a href="/christmas-tree-catalog.html">Catalog</a> ·
+    <a href="/contact/">Contact</a>
+  </p>
+</body>
 </html>

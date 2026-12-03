@@ -12,8 +12,8 @@ export default function Hero() {
           <h1 className="font-playfair text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.03] mb-7">Christmas trees<br /><span className="text-gold">built for retail.</span></h1>
           <p className="font-inter text-white/70 text-base md:text-lg leading-8 max-w-xl mb-9">A focused wholesale collection for importers, distributors, retailers and commercial projects. Explore 106 product series with size, material and variant details ready for quotation.</p>
           <div className="flex flex-wrap gap-3 mb-12">
-            <Link to="/products" className="inline-flex items-center gap-2 bg-gold text-white font-semibold px-7 py-4 rounded-md hover:bg-gold/90">Explore the full catalog <ArrowRight className="w-4 h-4" /></Link>
-            <Link to="/contact" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-7 py-4 rounded-md hover:bg-white/10">Request a quotation</Link>
+            <Link to="/products/" className="inline-flex items-center gap-2 bg-gold text-white font-semibold px-7 py-4 rounded-md hover:bg-gold/90">Explore the full catalog <ArrowRight className="w-4 h-4" /></Link>
+            <Link to="/contact/" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-7 py-4 rounded-md hover:bg-white/10">Request a quotation</Link>
           </div>
           <div className="grid grid-cols-3 gap-5 border-t border-white/15 pt-7 max-w-xl">
             <div><div className="font-playfair text-2xl font-bold text-white">106</div><div className="text-[11px] text-white/50 mt-1">Product series</div></div>

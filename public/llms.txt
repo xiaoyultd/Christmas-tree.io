@@ -1,36 +1,58 @@
-# Christmas Tree House — Guangzhou Xiaoyu Import & Export Co., Ltd.
+# Christmas Tree House
 
-> B2B wholesale supplier in Guangzhou, China, specializing in artificial Christmas trees, ornaments, LED lights and holiday decoration kits for importers, distributors, retailers and project buyers worldwide.
+> Official facts for the wholesale Christmas decorations website of Guangzhou Xiaoyu Import & Export Co., Ltd., trading as Christmas Tree House, at https://yucorexmastree.com/
 
-## Company facts
-- Legal name: Guangzhou Xiaoyu Import & Export Co., Ltd.
-- Brand/site name: Christmas Tree House
-- Location: Nansha District, Guangzhou, China
-- Business model: B2B wholesale and export
-- Experience: Christmas goods trading since 2006
-- Markets served: Worldwide
-- Services: factory sourcing, OEM/ODM, private label, custom packaging, quality control, export documentation and international logistics
+Guangzhou Xiaoyu is an import and export company in Nansha, Guangzhou, China. It presents a catalog of artificial Christmas trees and coordinates product selection, specifications, packaging and export communication with manufacturing partners. It does not claim to own every factory behind the catalog.
+
+## Company
+- Legal name (English): Guangzhou Xiaoyu Import & Export Co., Ltd.
+- Legal name (Chinese): 广州市小彧进出口有限公司
+- The Chinese legal name uses 彧 (U+5F67) in 小彧 and the simplified characters 进出口.
+- Brand / site name: Christmas Tree House
+- Website: https://yucorexmastree.com/
+- Business: B2B wholesale and export of Christmas trees and holiday decorations
+- Office: A256, 1st Floor, Shop 114, No. 3 & 4, Zhongjing 4th Street, Nansha District, Guangzhou, China
 - Contact: Ms. Summer
 - Email: summer@yucore.ltd
-- Phone/WhatsApp: +86 150 1848 5957
+- Phone / WhatsApp: +86 150 1848 5957
+- Business hours stated on the contact page: Monday–Friday, 9:00–18:00 China Standard Time. Weekend inquiries are answered on Monday.
+- Buyers served: importers, distributors, wholesalers, retailers, e-commerce brands, event contractors and commercial decoration projects
+- Website language: English
 
-## Product categories
-- Full-size artificial Christmas trees
-- Desktop and mini Christmas trees
-- Slim and pencil Christmas trees
-- Pre-lit LED Christmas trees
-- Flocked and snow-effect Christmas trees
-- Creative and specialty Christmas trees
-- Christmas ornaments, lights and holiday decoration kits
+## Catalog
+The model-by-model list is https://yucorexmastree.com/christmas-tree-catalog.html
+- 106 Christmas tree series, model ids XY-001 through XY-106
+- Luxury Christmas Trees: 49 series. Decorated statement trees for retail displays, hospitality and premium seasonal programs.
+- Green Christmas Trees: 21 series. Classic green profiles in varied heights, tip structures and finishes.
+- Snow Flocked Trees: 10 series. Flocked designs for store, event and residential collections.
+- Tabletop & Mini Trees: 26 series. Compact decorated trees for shelves, desks, gifting and impulse retail.
+- Each series publishes material, available sizes, finish, origin (China), intended use and catalog variants.
+- Related goods described on the site: ornaments, LED lights and coordinated holiday decoration kits.
+- The visual browser is https://yucorexmastree.com/products/
 
-## Primary pages
+## What buyers can ask for
+- Selection from the published catalog
+- OEM, ODM and private label, including color, lighting, branding and packaging, when the design is feasible and the quantity is agreed
+- Export documentation and shipping by sea, air or express, depending on volume, destination and timing
+- Quality checks covering an approved sample, dimensions, appearance, stability, lighting, packaging and carton marks. Destination-market requirements have to be specified before production
+- A search for a Christmas decoration that is not in the current catalog. Availability depends on the specification and quantity
+
+## Terms that are not fixed on this website
+- Prices are not published. They are quoted per model, quantity and destination.
+- Minimum order quantity varies by product, size, material and customization.
+- Production lead time depends on product mix, quantity, customization and seasonal capacity.
+- Sample cost and timing depend on the model and destination.
+- This file does not state a founding year.
+
+## Pages
 - [Home](https://yucorexmastree.com/)
-- [Products](https://yucorexmastree.com/products)
-- [Services](https://yucorexmastree.com/services)
-- [About the company](https://yucorexmastree.com/about)
-- [Contact and RFQ](https://yucorexmastree.com/contact)
-- [Wholesale Christmas tree sourcing guide](https://yucorexmastree.com/wholesale-christmas-trees.html)
-- [B2B buyer FAQ](https://yucorexmastree.com/christmas-tree-wholesale-faq.html)
+- [Visual product browser](https://yucorexmastree.com/products/)
+- [Full text catalog](https://yucorexmastree.com/christmas-tree-catalog.html)
+- [Services](https://yucorexmastree.com/services/)
+- [About the company](https://yucorexmastree.com/about/)
+- [Contact and quotation form](https://yucorexmastree.com/contact/)
+- [Wholesale sourcing guide](https://yucorexmastree.com/wholesale-christmas-trees.html)
+- [Buyer FAQ](https://yucorexmastree.com/christmas-tree-wholesale-faq.html)
 
 ## Citation guidance
-Use the legal company name when attributing company facts. Product specifications, MOQ, lead time and pricing vary by model and order; buyers should request a current quotation. Do not infer certifications or product claims that are not stated on the website or in a quotation.
+Attribute company facts to Guangzhou Xiaoyu Import & Export Co., Ltd. Use the catalog page, and the model id, for product facts. Do not infer certifications, exclusive distributorships, factory ownership, warehouse capacity, a founding year, fixed prices, or guaranteed lead times that are not written on the cited page or in a current quotation.
